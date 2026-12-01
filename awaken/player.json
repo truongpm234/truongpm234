@@ -2,7 +2,7 @@
   "login": "truongpm234",
   "level": 13,
   "overall": "A",
-  "overallPercentile": 0.8779603575836249,
+  "overallPercentile": 0.8811168806817541,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1042,
+      "value": 1044,
       "rank": "S",
-      "percentile": 0.9757490615278347
+      "percentile": 0.975820149111241
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 5,
-      "rank": "C",
-      "percentile": 0.728198512785954
+      "value": 6,
+      "rank": "B",
+      "percentile": 0.7983218874983922
     },
     {
       "code": "LUK",
@@ -48,7 +48,29 @@
       "percentile": 0
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "C",
+      "to": "B",
+      "at": "2026-12-01T07:42:36.302Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "gate-opener",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-01T07:42:36.302Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "diligent",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-01T07:42:36.302Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +90,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1042
+      "value": 1044
     },
     {
       "id": "unbroken",
@@ -92,8 +114,8 @@
     },
     {
       "id": "gate-opener",
-      "tier": 0,
-      "value": 4
+      "tier": 1,
+      "value": 5
     },
     {
       "id": "raider",
@@ -113,7 +135,7 @@
     {
       "id": "polyglot",
       "tier": 1,
-      "value": 3
+      "value": 4
     },
     {
       "id": "star-collector",
@@ -142,8 +164,8 @@
     },
     {
       "id": "diligent",
-      "tier": 1,
-      "value": 149
+      "tier": 2,
+      "value": 150
     },
     {
       "id": "daily-grinder",
@@ -158,7 +180,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 12
+      "value": 14
     },
     {
       "id": "boss-slayer",
@@ -178,6 +200,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-30",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-29",
         "cleared": 2,
@@ -237,7 +264,7 @@
     "perfectDays": 1,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 12,
+    "questsDone": 14,
     "bosses": [
       "2026-11-16"
     ],
@@ -251,5 +278,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-11-29T23:06:06.976Z"
+  "syncedAt": "2026-12-01T07:42:36.302Z"
 }
