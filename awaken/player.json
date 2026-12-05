@@ -2,7 +2,7 @@
   "login": "truongpm234",
   "level": 13,
   "overall": "A",
-  "overallPercentile": 0.8781976375568662,
+  "overallPercentile": 0.8816774297017248,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1049,
+      "value": 1081,
       "rank": "S",
-      "percentile": 0.9759965152628487
+      "percentile": 0.9770811982557408
     },
     {
       "code": "AGI",
-      "value": 86,
+      "value": 89,
       "rank": "SS",
-      "percentile": 0.9817717578962726
+      "percentile": 0.9827280141014871
     },
     {
       "code": "INT",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 5,
-      "rank": "C",
-      "percentile": 0.728198512785954
+      "value": 6,
+      "rank": "B",
+      "percentile": 0.7983218874983922
     },
     {
       "code": "LUK",
@@ -49,6 +49,27 @@
     }
   ],
   "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "C",
+      "to": "B",
+      "at": "2026-12-05T23:11:28.514Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "gate-opener",
+      "from": "0",
+      "to": "1",
+      "at": "2026-12-05T23:11:28.514Z"
+    },
+    {
+      "kind": "achievement",
+      "subject": "polyglot",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-05T23:11:28.514Z"
+    },
     {
       "kind": "stat",
       "subject": "VIT",
@@ -83,35 +104,28 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-01T07:42:36.302Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "diligent",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-01T07:42:36.302Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 79
+      "value": 82
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 70
+      "value": 73
     },
     {
       "id": "yolo",
       "tier": 3,
-      "value": 79
+      "value": 82
     },
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1049
+      "value": 1081
     },
     {
       "id": "unbroken",
@@ -121,22 +135,22 @@
     {
       "id": "night-owl",
       "tier": 1,
-      "value": 24
+      "value": 20
     },
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 8
+      "value": 10
     },
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 25
+      "value": 24
     },
     {
       "id": "gate-opener",
-      "tier": 0,
-      "value": 4
+      "tier": 1,
+      "value": 5
     },
     {
       "id": "raider",
@@ -155,8 +169,8 @@
     },
     {
       "id": "polyglot",
-      "tier": 1,
-      "value": 4
+      "tier": 2,
+      "value": 5
     },
     {
       "id": "star-collector",
@@ -186,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 151
+      "value": 155
     },
     {
       "id": "daily-grinder",
@@ -201,7 +215,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 21
+      "value": 23
     },
     {
       "id": "boss-slayer",
@@ -221,6 +235,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-05",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-04",
         "cleared": 3,
@@ -298,9 +317,9 @@
       }
     ],
     "perfectDays": 2,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
-    "questsDone": 21,
+    "questsDone": 23,
     "bosses": [
       "2026-11-30",
       "2026-11-16"
@@ -316,5 +335,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-04T23:52:33.864Z"
+  "syncedAt": "2026-12-05T23:11:28.514Z"
 }
