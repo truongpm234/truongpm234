@@ -2,7 +2,7 @@
   "login": "truongpm234",
   "level": 13,
   "overall": "A",
-  "overallPercentile": 0.8816774297017248,
+  "overallPercentile": 0.8816860694049801,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1081,
+      "value": 1082,
       "rank": "S",
-      "percentile": 0.9770811982557408
+      "percentile": 0.977113911129097
     },
     {
       "code": "AGI",
@@ -125,7 +125,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1081
+      "value": 1082
     },
     {
       "id": "unbroken",
@@ -140,7 +140,7 @@
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 10
+      "value": 11
     },
     {
       "id": "weekend-warrior",
@@ -200,7 +200,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 155
+      "value": 156
     },
     {
       "id": "daily-grinder",
@@ -235,6 +235,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 1,
@@ -340,5 +345,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-06T23:17:56.652Z"
+  "syncedAt": "2026-12-08T05:39:51.303Z"
 }
