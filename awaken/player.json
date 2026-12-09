@@ -2,7 +2,7 @@
   "login": "truongpm234",
   "level": 13,
   "overall": "A",
-  "overallPercentile": 0.8816860694049801,
+  "overallPercentile": 0.8817205488586627,
   "layout": "bento",
   "class": {
     "name": "Holy Knight",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1082,
+      "value": 1086,
       "rank": "S",
-      "percentile": 0.977113911129097
+      "percentile": 0.9772440706604179
     },
     {
       "code": "AGI",
@@ -90,20 +90,6 @@
       "from": "1",
       "to": "2",
       "at": "2026-12-03T18:47:47.152Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "C",
-      "to": "B",
-      "at": "2026-12-01T07:42:36.302Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "gate-opener",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-01T07:42:36.302Z"
     }
   ],
   "achievements": [
@@ -125,7 +111,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1082
+      "value": 1086
     },
     {
       "id": "unbroken",
@@ -134,13 +120,13 @@
     },
     {
       "id": "night-owl",
-      "tier": 1,
-      "value": 20
+      "tier": 0,
+      "value": 19
     },
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 11
+      "value": 10
     },
     {
       "id": "weekend-warrior",
@@ -215,7 +201,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 24
+      "value": 26
     },
     {
       "id": "boss-slayer",
@@ -225,7 +211,7 @@
     {
       "id": "escape-artist",
       "tier": 0,
-      "value": 1
+      "value": 2
     },
     {
       "id": "collector",
@@ -235,6 +221,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-08",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-07",
         "cleared": 0,
@@ -329,12 +320,12 @@
     "perfectDays": 2,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 24,
+    "questsDone": 26,
     "bosses": [
       "2026-11-30",
       "2026-11-16"
     ],
-    "escapes": 1,
+    "escapes": 2,
     "kinds": [
       "contribute",
       "average",
@@ -345,5 +336,5 @@
       "three"
     ]
   },
-  "syncedAt": "2026-12-08T05:39:51.303Z"
+  "syncedAt": "2026-12-09T02:32:11.117Z"
 }
