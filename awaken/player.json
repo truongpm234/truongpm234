@@ -76,20 +76,6 @@
       "from": "B",
       "to": "C",
       "at": "2026-12-04T23:52:33.864Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "polyglot",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-03T18:47:47.152Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-03T18:47:47.152Z"
     }
   ],
   "achievements": [
@@ -222,6 +208,11 @@
   "quests": {
     "days": [
       {
+        "date": "2026-12-10",
+        "cleared": 0,
+        "total": 3
+      },
+      {
         "date": "2026-12-09",
         "cleared": 2,
         "total": 3
@@ -342,5 +333,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-10T06:48:49.406Z"
+  "syncedAt": "2026-12-11T08:31:30.601Z"
 }
