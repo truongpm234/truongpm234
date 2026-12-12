@@ -69,13 +69,6 @@
       "from": "1",
       "to": "2",
       "at": "2026-12-05T23:11:28.514Z"
-    },
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "B",
-      "to": "C",
-      "at": "2026-12-04T23:52:33.864Z"
     }
   ],
   "achievements": [
@@ -187,7 +180,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 28
+      "value": 29
     },
     {
       "id": "boss-slayer",
@@ -207,6 +200,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-11",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-10",
         "cleared": 0,
@@ -316,7 +314,7 @@
     "perfectDays": 2,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 28,
+    "questsDone": 29,
     "bosses": [
       "2026-11-30",
       "2026-11-16"
@@ -333,5 +331,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-11T08:31:30.601Z"
+  "syncedAt": "2026-12-12T08:43:20.737Z"
 }
