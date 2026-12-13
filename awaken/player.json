@@ -48,29 +48,7 @@
       "percentile": 0
     }
   ],
-  "events": [
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "C",
-      "to": "B",
-      "at": "2026-12-05T23:11:28.514Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "gate-opener",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-05T23:11:28.514Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "polyglot",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-05T23:11:28.514Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -95,7 +73,7 @@
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 18
+      "value": 17
     },
     {
       "id": "night-owl",
@@ -165,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 2,
-      "value": 156
+      "value": 155
     },
     {
       "id": "daily-grinder",
@@ -200,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-12",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-11",
         "cleared": 1,
@@ -331,5 +314,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-12T08:43:20.737Z"
+  "syncedAt": "2026-12-13T06:51:04.563Z"
 }
