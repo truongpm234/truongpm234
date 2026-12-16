@@ -156,7 +156,7 @@
     {
       "id": "daily-grinder",
       "tier": 0,
-      "value": 2
+      "value": 3
     },
     {
       "id": "perfect-week",
@@ -166,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 31
+      "value": 34
     },
     {
       "id": "boss-slayer",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-15",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-14",
         "cleared": 2,
@@ -312,10 +317,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 2,
-    "run": 0,
+    "perfectDays": 3,
+    "run": 1,
     "bestRun": 1,
-    "questsDone": 31,
+    "questsDone": 34,
     "bosses": [
       "2026-11-30",
       "2026-11-16"
@@ -332,5 +337,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-15T13:17:12.499Z"
+  "syncedAt": "2026-12-16T08:00:23.864Z"
 }
