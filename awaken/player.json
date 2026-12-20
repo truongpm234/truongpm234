@@ -96,7 +96,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 24
+      "value": 25
     },
     {
       "id": "gate-opener",
@@ -150,8 +150,8 @@
     },
     {
       "id": "diligent",
-      "tier": 2,
-      "value": 156
+      "tier": 1,
+      "value": 149
     },
     {
       "id": "daily-grinder",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-20",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-19",
         "cleared": 1,
@@ -357,5 +362,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-19T20:14:04.818Z"
+  "syncedAt": "2026-12-20T20:34:21.941Z"
 }
